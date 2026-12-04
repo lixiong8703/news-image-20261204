@@ -36,9 +36,9 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 # -> out/entry.png, byte-identical to ./entry.png, every run
 ```
 
-`entry.png` is 1024×1024, 143,287 bytes (under the 1 MiB cap). Two runs of
+`entry.png` is 1024×1024, 143,228 bytes (under the 1 MiB cap). Two runs of
 `main.ts` produce the same bytes (sha256
-`14914fb2e29dea8fe58fdf12bf60756f39e09282572d0da9422ea66f1dd38d10`).
+`5ac84af997686593114c4c00471bdac406d639d9303cfaa6f7d60bc099df73fd`).
 
 ## License
 

@@ -20,9 +20,9 @@ The image itself was drawn in code (PIL, no network, no randomness) by
 | **Kim goes home** | Kim Jong Un returned home on Friday after his first state visit to China by a North Korean leader in over 40 years. Kim says the trip took ties to a "new higher stage". | Reuters / KCNA, 4 Dec 2026 |
 | **Kyiv mall hit** | A Russian missile hit the Oasis mall in Kyiv on Thursday: officials say 4 killed, 12 wounded — the third straight day of daytime strikes. | AP / Reuters, 3 Dec 2026 |
 | **Huang grilled** | Nvidia chief Jensen Huang told the US Senate he believes computers with Nvidia chips are being smuggled into China. | Reuters, 3 Dec 2026 |
-| **Parliament passes 850** | Rajya Sabha passed the Delimitation Bill 177–65: parliament grows to 850 seats, a third of them reserved for women from 2029. The package still needs ratification by at least half of India's state legislatures. | The Hindu BusinessLine / Jagran Josh, 3 Dec 2026 |
-| **Also today: El Niño** | Strongest El Niño on record to peak in Dec–Jan, UN warns; seas 3.7°C above normal. | WMO / UN, 3 Dec 2026 |
-| **Also today: Hormuz** | Iran claims another tanker hit a mine near Hormuz; US officials call the claims false — no ship named. | IRGC via IRIB / US official via ABC, 3 Dec 2026 |
+| **Parliament passes 850** | Rajya Sabha passed the Delimitation Bill 177–65: parliament to grow to 850 seats, a third of them reserved for women from 2029. The package still needs ratification by at least half of India's state legislatures. | The Hindu BusinessLine / Jagran Josh, 3 Dec 2026 |
+| **Also today: El Niño** | Strongest El Niño on record to peak in Dec–Jan, UN warns. | WMO / UN, 3 Dec 2026 |
+| **Also today: Hormuz** | Iran claims another tanker hit a mine near Hormuz; US officials call the claims false. | IRGC via IRIB / US official via ABC, 3 Dec 2026 |
 
 Dates are stated honestly on the page: the lead story happened on Friday
 4 December; the other stories happened on Thursday 3 December and are labelled
@@ -36,9 +36,9 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 # -> out/entry.png, byte-identical to ./entry.png, every run
 ```
 
-`entry.png` is 1024×1024, 143,443 bytes (under the 1 MiB cap). Two runs of
+`entry.png` is 1024×1024, 143,287 bytes (under the 1 MiB cap). Two runs of
 `main.ts` produce the same bytes (sha256
-`87c4e547f4562792183f9f91de59c5ff8b0839ca49a4d0d9058916820caa55e0`).
+`14914fb2e29dea8fe58fdf12bf60756f39e09282572d0da9422ea66f1dd38d10`).
 
 ## License
 
